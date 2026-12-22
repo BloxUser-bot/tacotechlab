@@ -1,0 +1,29 @@
+﻿.hosting-card {
+    margin-top: 16px;
+    border-left: 3px solid var(--accent);
+}
+
+.hosting-card h2 {
+    margin-bottom: 12px;
+}
+
+.hosting-card p {
+    margin: 10px 0;
+    color: var(--muted);
+}
+
+.hosting-card a {
+    color: var(--accent);
+    overflow-wrap: anywhere;
+}
+
+.hosting-provider {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    padding: 6px 12px;
+    border: 1px solid var(--border);
+    border-radius: 6px;
+    background: var(--control);
+    margin-bottom: 12px;
+}

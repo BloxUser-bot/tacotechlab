@@ -1,23 +1,41 @@
-﻿# Privacy Information
+﻿# TacoTechLab Privacy Policy
 
-TacoTechLab Software Center
+## Website
 
-The website is designed to operate without
-advertising trackers or analytics.
+TacoTechLab Software Center is a static website.
 
-Appearance and language preferences may be stored
-locally in the browser.
+The website does not intentionally collect personal information
+through analytics, advertising, tracking scripts or user accounts.
 
-No user account is required to browse the catalog.
+## Hosting
 
-Email links open the user's configured email service.
-Email communication is processed by the relevant
-email providers.
+The website is intended to be hosted using GitHub Pages.
 
-A hosting provider may process connection
-information and standard server logs.
+GitHub may process technical information associated with website
+visits, including IP addresses and browser information.
 
-This information must be reviewed and updated
-before public deployment.
+GitHub Privacy Statement:
+https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement
+
+## Local storage
+
+Theme, accent color, language and interface preferences
+may be stored locally in your browser.
+
+These preferences can be reset using the website settings.
+
+## Contact
+
+Email communication is voluntary and handled through
+the respective email service providers.
 
 Contact: TacoTechLab@proton.me
+
+## Software
+
+Taco Monitor is currently distributed privately.
+The website does not provide a public installer.
+
+## Changes
+
+This policy may be updated as the website evolves.

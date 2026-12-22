@@ -1,4 +1,10 @@
-﻿# Changelog
+﻿# Hosting and Privacy Update
+
+- Added GitHub Pages privacy information.
+- Added asset ownership review documentation.
+- Clarified private software distribution.
+
+# Changelog
 
 ## 1.0.0 - Official Release
 
@@ -57,3 +63,4 @@
 - Initial website
 - Product experience
 - Premium design system
+
