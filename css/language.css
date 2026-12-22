@@ -1,0 +1,38 @@
+﻿/* Language Engine */
+
+.language-control {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.language-control select {
+    min-width: 75px;
+    padding: 6px 10px;
+    font-size: 12px;
+    font-weight: 600;
+    background: var(--control);
+    color: var(--text);
+    border: 1px solid var(--border);
+    border-radius: 6px;
+}
+
+.language-control select:hover {
+    border-color: var(--accent);
+}
+
+.topbar-tools {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+}
+
+@media (max-width: 480px) {
+    .topbar-tools {
+        gap: 6px;
+    }
+
+    .topbar-left > span:first-of-type {
+        display: none;
+    }
+}

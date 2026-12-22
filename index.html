@@ -1,0 +1,884 @@
+﻿<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+<meta name="referrer" content="no-referrer">
+<meta name="description" content="TacoTechLab Software Center - Independent software development.">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self' data:; connect-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none';">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TacoTechLab | Software Center</title>
+    <link rel="icon" href="assets/icons/logo.svg">
+    <link rel="stylesheet" href="css/center.css">
+    <script src="js/center.js" defer></script>
+<link rel="stylesheet" href="css/monitor-center.css"><script src="js/monitor-center.js" defer></script><link rel="stylesheet" href="css/registry.css">
+<script src="data/registry.js" defer></script>
+<script src="js/registry-engine.js" defer></script>
+<link rel="stylesheet" href="css/language.css">
+<script src="data/translations.js" defer></script>
+<script src="data/translations-sk.js" defer></script>
+<script src="js/language-engine.js" defer></script>
+<link rel="stylesheet" href="css/contact.css">
+<script src="js/contact.js" defer></script>
+<link rel="stylesheet" href="css/security.css">
+<script src="js/security.js" defer></script>
+<link rel="stylesheet" href="css/professional.css">
+<script src="js/professional.js" defer></script>
+<link rel="stylesheet" href="css/release.css">
+
+<link rel="stylesheet" href="css/final.css">
+<script src="js/final.js" defer></script>
+</head>
+<body>
+
+<div class="app-shell" id="app-shell">
+
+    <aside class="sidebar" id="sidebar">
+
+        <div class="brand">
+            <img src="assets/icons/logo.svg" alt="">
+            <div class="brand-text">
+                <strong>TACO TECH</strong>
+                <small>SOFTWARE CENTER</small>
+            </div>
+        </div>
+
+        <button class="collapse-button" id="collapse-button"
+                aria-label="Toggle sidebar" aria-expanded="true">
+            <span data-icon="menu"></span>
+            <span class="nav-text">Menu</span>
+        </button>
+
+        <nav class="navigation">
+
+            <div class="nav-group">WORKSPACE</div>
+
+            <button class="nav-item active" data-page="overview">
+                <span data-icon="dashboard"></span>
+                <span class="nav-text">Overview</span>
+            </button>
+
+            <button class="nav-item" data-page="applications">
+                <span data-icon="apps"></span>
+                <span class="nav-text">Applications</span>
+            </button>
+
+            <button class="nav-item product-nav" data-page="monitor">
+    <span data-icon="gpu"></span>
+    <span class="nav-text">Taco Monitor</span>
+</button>
+<button class="nav-item" data-page="releases">
+                <span data-icon="download"></span>
+                <span class="nav-text">Releases</span>
+            </button>
+
+            <div class="nav-group">INFORMATION</div>
+
+            <button class="nav-item" data-page="roadmap">
+                <span data-icon="roadmap"></span>
+                <span class="nav-text">Roadmap</span>
+            </button>
+
+            <button class="nav-item" data-page="support">
+                <span data-icon="support"></span>
+                <span class="nav-text">Support</span>
+            </button>
+
+            <button class="nav-item" data-page="privacy">
+    <span data-icon="shield"></span>
+    <span class="nav-text">Privacy</span>
+</button>
+<button class="nav-item" data-page="about">
+                <span data-icon="info"></span>
+                <span class="nav-text">About</span>
+            </button>
+
+            <div class="nav-group">PREFERENCES</div>
+
+            <button class="nav-item" data-page="appearance">
+                <span data-icon="palette"></span>
+                <span class="nav-text">Appearance</span>
+            </button>
+
+        </nav>
+
+        <div class="sidebar-footer">
+            <span class="status-dot"></span>
+            <span class="nav-text">Version 1.0.0</span>
+        </div>
+
+    </aside>
+
+    <main class="workspace">
+
+        <header class="topbar">
+            <div class="topbar-left">
+                <button id="mobile-menu" aria-label="Open menu"
+                        data-icon="menu"></button>
+                <span>TacoTechLab</span>
+                <span class="separator">/</span>
+                <strong id="breadcrumb">Overview</strong>
+            </div>
+            <div class="local-status">
+                <span class="status-dot"></span>
+                Local workspace
+            </div>
+        </header>
+
+        <div class="page-container">
+
+            <section class="page" id="overview">
+                <div class="page-heading">
+                    <div>
+                        <h1>Overview</h1>
+                        <p>Welcome to the TacoTechLab ecosystem.</p>
+                    </div>
+                    <span class="chip">Official Release</span>
+                </div>
+
+                <div class="metrics-grid">
+
+                    <article class="card metric">
+                        <span class="metric-icon" data-icon="apps"></span>
+                        <small>APPLICATIONS</small>
+                        <strong>01</strong>
+                        <p>Available products</p>
+                    </article>
+
+                    <article class="card metric">
+                        <span class="metric-icon" data-icon="download"></span>
+                        <small>LATEST RELEASE</small>
+                        <strong>1.0.0</strong>
+                        <p>Taco Monitor Beta</p>
+                    </article>
+
+                    <article class="card metric">
+                        <span class="metric-icon" data-icon="shield"></span>
+                        <small>DISTRIBUTION</small>
+                        <strong>Private</strong>
+                        <p>Authorized testing</p>
+                    </article>
+
+                </div>
+
+                <h2 class="section-title">Featured application</h2>
+
+                <article class="card featured-product">
+
+                    <div class="product-information">
+                        <div class="product-heading">
+                            <img src="assets/icons/monitor.svg" alt="">
+                            <div>
+                                <h2>Taco Monitor</h2>
+                                <p>Hardware monitoring for Windows</p>
+                            </div>
+                        </div>
+
+                        <div class="chips">
+                            <span class="chip">Windows</span>
+                            <span class="chip">1.0.0 Beta</span>
+                            <span class="chip">Private Edition</span>
+                        </div>
+
+                        <p>Monitor your processor, graphics card,
+                           memory, storage and system performance
+                           from one unified interface.</p>
+
+                        <a class="primary-button"
+                           href="#monitor">
+                            View application
+                        </a>
+                    </div>
+
+                    <div class="product-preview">
+                        <div class="preview-bar">
+                            <span>TACO MONITOR</span>
+                            <small>1.0.0</small>
+                        </div>
+
+                        <div class="preview-metrics">
+                            <div>
+                                <small>CPU</small>
+                                <strong>12%</strong>
+                                <progress value="12" max="100"></progress>
+                            </div>
+                            <div>
+                                <small>GPU</small>
+                                <strong>24%</strong>
+                                <progress value="24" max="100"></progress>
+                            </div>
+                            <div>
+                                <small>RAM</small>
+                                <strong>48%</strong>
+                                <progress value="48" max="100"></progress>
+                            </div>
+                        </div>
+
+                        <div class="graph">
+                            <small>PERFORMANCE HISTORY</small>
+                            <svg viewBox="0 0 400 100"
+                                 preserveAspectRatio="none">
+                                <path class="graph-grid"
+                                      d="M0 25 H400 M0 50 H400 M0 75 H400"/>
+                                <path class="graph-area"
+                                      d="M0 80 L20 65 L40 70 L60 42 L80 55 L100 60 L120 25 L140 38 L160 55 L180 45 L200 66 L220 50 L240 20 L260 45 L280 38 L300 55 L320 28 L340 42 L360 35 L380 48 L400 32 V100 H0 Z"/>
+                                <path class="graph-line"
+                                      d="M0 80 L20 65 L40 70 L60 42 L80 55 L100 60 L120 25 L140 38 L160 55 L180 45 L200 66 L220 50 L240 20 L260 45 L280 38 L300 55 L320 28 L340 42 L360 35 L380 48 L400 32"/>
+                            </svg>
+                        </div>
+
+                        <small class="preview-caption">
+                            Illustrative preview - not live data
+                        </small>
+                    </div>
+
+                </article>
+
+                <h2 class="section-title">Development activity</h2>
+
+                <div class="card activity">
+                    <span class="activity-icon" data-icon="check"></span>
+                    <div>
+                        <strong>Taco Monitor 1.0.0 Beta</strong>
+                        <p>First functional private beta release.</p>
+                    </div>
+                    <small>Dec 22, 2026</small>
+                </div>
+
+            </section>
+
+            <section class="page" id="applications" hidden>
+                <div class="page-heading">
+                    <div>
+                        <h1>Applications</h1>
+                        <p>Explore software developed by TacoTechLab.</p>
+                    </div>
+                </div>
+
+                <div class="toolbar">
+                    <input type="search" id="app-search"
+                           placeholder="Search applications..."
+                           aria-label="Search applications">
+
+                    <select id="app-filter" aria-label="Filter applications">
+                        <option value="all">All applications</option>
+                        <option value="available">Available</option>
+                        <option value="upcoming">Upcoming</option>
+                    </select>
+                </div>
+
+                <div class="applications-grid">
+
+                    <article class="card application-card"
+                             data-status="available"
+                             data-search="taco monitor hardware windows diagnostics">
+
+                        <img src="assets/icons/monitor.svg" alt="">
+                        <span class="chip">Private Beta</span>
+                        <h2>Taco Monitor</h2>
+                        <p>Advanced hardware monitoring and diagnostics.</p>
+                        <small>Version 1.0.0 - Windows</small>
+
+                        <a class="primary-button"
+                           href="#monitor">View application</a>
+                    </article>
+
+                    <article class="card application-card"
+                             data-status="upcoming"
+                             data-search="next project upcoming">
+
+                        <img src="assets/icons/package.svg" alt="">
+                        <span class="chip">Upcoming</span>
+                        <h2>Next project</h2>
+                        <p>More software is planned for the ecosystem.</p>
+                        <small>Not yet available</small>
+                    </article>
+
+                </div>
+
+                <p id="empty-results" hidden>No matching applications.</p>
+
+            </section>
+
+            <section class="page" id="monitor" hidden>
+
+    <div class="page-heading">
+        <div>
+            <h1>Taco Monitor</h1>
+            <p>Hardware monitoring and system diagnostics.</p>
+        </div>
+        <span class="chip">Private Beta</span>
+    </div>
+
+    <article class="card monitor-hero">
+
+        <div class="product-heading">
+            <img src="assets/icons/monitor.svg" alt="">
+            <div>
+                <h2>Taco Monitor</h2>
+                <p>Version 1.0.0 Beta - Private Edition</p>
+            </div>
+        </div>
+
+        <p class="monitor-description">
+            A unified Windows application for monitoring hardware,
+            analyzing performance and understanding your system.
+        </p>
+
+        <div class="chips">
+            <span class="chip">Windows</span>
+            <span class="chip">Local processing</span>
+            <span class="chip">Private Software</span>
+        </div>
+
+        <div class="monitor-tabs" aria-label="Product sections">
+            <button data-monitor-tab="features" class="selected">
+                Features
+            </button>
+            <button data-monitor-tab="performance">
+                Performance
+            </button>
+            <button data-monitor-tab="gallery">
+                Gallery
+            </button>
+            <button data-monitor-tab="requirements">
+                Requirements
+            </button>
+            <button data-monitor-tab="history">
+                Changelog
+            </button>
+        </div>
+
+    </article>
+
+    <div data-monitor-panel="features">
+
+        <h2 class="section-title">Hardware monitoring</h2>
+
+        <div class="monitor-feature-grid">
+
+            <article class="card monitor-feature">
+                <span data-icon="cpu"></span>
+                <h2>Processor</h2>
+                <p>CPU utilization, frequency and individual cores.</p>
+            </article>
+
+            <article class="card monitor-feature">
+                <span data-icon="gpu"></span>
+                <h2>Graphics</h2>
+                <p>GPU utilization, VRAM, temperature and power.</p>
+            </article>
+
+            <article class="card monitor-feature">
+                <span data-icon="memory"></span>
+                <h2>Memory</h2>
+                <p>Real-time RAM usage and available capacity.</p>
+            </article>
+
+            <article class="card monitor-feature">
+                <span data-icon="storage"></span>
+                <h2>Storage</h2>
+                <p>Disk usage, transfer rates and health diagnostics.</p>
+            </article>
+
+            <article class="card monitor-feature">
+                <span data-icon="network"></span>
+                <h2>Network</h2>
+                <p>Real-time download and upload activity.</p>
+            </article>
+
+            <article class="card monitor-feature">
+                <span data-icon="battery"></span>
+                <h2>Battery</h2>
+                <p>Battery level and charging status.</p>
+            </article>
+
+        </div>
+
+        <h2 class="section-title">Additional capabilities</h2>
+
+        <div class="monitor-feature-grid">
+
+            <article class="card monitor-feature">
+                <span data-icon="dashboard"></span>
+                <h2>Statistics</h2>
+                <p>Session statistics and CSV export.</p>
+            </article>
+
+            <article class="card monitor-feature">
+                <span data-icon="shield"></span>
+                <h2>Diagnostics</h2>
+                <p>Hardware information and temperature alerts.</p>
+            </article>
+
+            <article class="card monitor-feature">
+                <span data-icon="palette"></span>
+                <h2>Appearance</h2>
+                <p>Multiple themes and customizable accent colors.</p>
+            </article>
+
+        </div>
+
+    </div>
+
+    <div data-monitor-panel="performance" hidden>
+
+        <h2 class="section-title">Performance benchmark</h2>
+
+        <div class="metrics-grid">
+
+            <article class="card metric">
+                <small>AVERAGE CPU</small>
+                <strong>0.741%</strong>
+                <p>Process tree utilization</p>
+            </article>
+
+            <article class="card metric">
+                <small>AVERAGE MEMORY</small>
+                <strong>111.24 MiB</strong>
+                <p>Process tree RSS</p>
+            </article>
+
+            <article class="card metric">
+                <small>TEST DURATION</small>
+                <strong>30 min</strong>
+                <p>360 samples</p>
+            </article>
+
+        </div>
+
+        <article class="card content-card benchmark-details">
+
+            <h2>Benchmark results</h2>
+
+            <div class="table-scroll">
+                <table class="monitor-table">
+                    <thead>
+                        <tr>
+                            <th>Metric</th>
+                            <th>Result</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr><td>Average CPU</td><td>0.741%</td></tr>
+                        <tr><td>Maximum CPU</td><td>3.050%</td></tr>
+                        <tr><td>Average RAM</td><td>111.241 MiB</td></tr>
+                        <tr><td>Maximum RAM</td><td>191.352 MiB</td></tr>
+                        <tr><td>Final RAM</td><td>86.79 MiB</td></tr>
+                        <tr><td>Samples</td><td>360</td></tr>
+                        <tr><td>Duration</td><td>1804 seconds</td></tr>
+                        <tr><td>Process exit</td><td>Not observed</td></tr>
+                    </tbody>
+                </table>
+            </div>
+
+            <p>
+                Measured using Taco Monitor 0.9.5 RC on the
+                development computer. Results vary by hardware.
+                This test does not independently verify UI responsiveness.
+            </p>
+
+        </article>
+
+    </div>
+
+    <div data-monitor-panel="gallery" hidden>
+
+        <h2 class="section-title">Application gallery</h2>
+
+        <div class="monitor-gallery">
+
+            <article class="card gallery-card">
+                <div class="gallery-preview">
+                    <img data-screenshot="dashboard.png"
+                         alt="Taco Monitor dashboard" hidden>
+                    <div class="gallery-placeholder">
+                        <span data-icon="dashboard"></span>
+                        <p>Dashboard screenshot pending</p>
+                    </div>
+                </div>
+                <h2>Dashboard</h2>
+            </article>
+
+            <article class="card gallery-card">
+                <div class="gallery-preview">
+                    <img data-screenshot="processor.png"
+                         alt="Taco Monitor processor page" hidden>
+                    <div class="gallery-placeholder">
+                        <span data-icon="cpu"></span>
+                        <p>Processor screenshot pending</p>
+                    </div>
+                </div>
+                <h2>Processor</h2>
+            </article>
+
+            <article class="card gallery-card">
+                <div class="gallery-preview">
+                    <img data-screenshot="graphics.png"
+                         alt="Taco Monitor graphics page" hidden>
+                    <div class="gallery-placeholder">
+                        <span data-icon="gpu"></span>
+                        <p>Graphics screenshot pending</p>
+                    </div>
+                </div>
+                <h2>Graphics</h2>
+            </article>
+
+            <article class="card gallery-card">
+                <div class="gallery-preview">
+                    <img data-screenshot="appearance.png"
+                         alt="Taco Monitor appearance page" hidden>
+                    <div class="gallery-placeholder">
+                        <span data-icon="palette"></span>
+                        <p>Appearance screenshot pending</p>
+                    </div>
+                </div>
+                <h2>Appearance</h2>
+            </article>
+
+        </div>
+
+    </div>
+
+    <div data-monitor-panel="requirements" hidden>
+
+        <h2 class="section-title">System compatibility</h2>
+
+        <article class="card content-card">
+
+            <table class="monitor-table">
+                <tbody>
+                    <tr>
+                        <td>Operating system</td>
+                        <td>Windows</td>
+                    </tr>
+                    <tr>
+                        <td>Architecture</td>
+                        <td>64-bit development build</td>
+                    </tr>
+                    <tr>
+                        <td>Internet connection</td>
+                        <td>Not required for local monitoring</td>
+                    </tr>
+                    <tr>
+                        <td>Graphics monitoring</td>
+                        <td>Hardware and driver dependent</td>
+                    </tr>
+                    <tr>
+                        <td>Distribution</td>
+                        <td>Private testing</td>
+                    </tr>
+                </tbody>
+            </table>
+
+            <p>
+                Formal minimum hardware requirements have not
+                yet been established through compatibility testing.
+            </p>
+
+        </article>
+
+    </div>
+
+    <div data-monitor-panel="history" hidden>
+
+        <h2 class="section-title">Release history</h2>
+
+        <article class="card content-card release-entry">
+            <span class="chip">LATEST RELEASE</span>
+            <h2>1.0.0 Beta</h2>
+            <small>December 22, 2026</small>
+            <p>First functional private beta release.</p>
+            <ul>
+                <li>Windows installer</li>
+                <li>Unified hardware monitoring</li>
+                <li>Customizable interface</li>
+                <li>Local statistics and diagnostics</li>
+            </ul>
+        </article>
+
+        <article class="card content-card release-entry">
+            <h2>0.9.5 RC</h2>
+            <p>Release candidate and stability testing.</p>
+        </article>
+
+        <article class="card content-card release-entry">
+            <h2>0.9.2</h2>
+            <p>Development release and interface improvements.</p>
+        </article>
+
+    </div>
+
+    <article class="card content-card distribution-card">
+        <span data-icon="shield"></span>
+        <div>
+            <h2>Private distribution</h2>
+            <p>Currently available to authorized testers only.</p>
+        </div>
+    </article>
+
+</section>
+<section class="page" id="releases" hidden>
+                <div class="page-heading">
+                    <div>
+                        <h1>Releases</h1>
+                        <p>Software versions and release history.</p>
+                    </div>
+                </div>
+
+                <article class="card content-card">
+                    <span class="chip">LATEST RELEASE</span>
+                    <h2>Taco Monitor 1.0.0 Beta</h2>
+                    <p>Released December 22, 2026.</p>
+                    <ul>
+                        <li>Hardware monitoring dashboard</li>
+                        <li>System diagnostics</li>
+                        <li>Customizable appearance</li>
+                        <li>Performance statistics and CSV export</li>
+                        <li>Windows installer</li>
+                    </ul>
+                    <p>Distribution is currently private.
+                       No public download is available.</p>
+                    <a class="primary-button"
+                       href="#monitor">Release details</a>
+                </article>
+            </section>
+
+            <section class="page" id="roadmap" hidden>
+                <div class="page-heading">
+                    <div>
+                        <h1>Roadmap</h1>
+                        <p>The future of TacoTechLab.</p>
+                    </div>
+                </div>
+
+                <article class="card content-card">
+                    <small>COMPLETED</small>
+                    <h2>Taco Monitor 1.0.0 Beta</h2>
+                    <p>Initial private beta release.</p>
+                </article>
+
+                <article class="card content-card">
+                    <small>IN DEVELOPMENT</small>
+                    <h2>TacoTechLab Software Center</h2>
+                    <p>Unified design and application catalog.</p>
+                </article>
+
+                <article class="card content-card">
+                    <small>PLANNED</small>
+                    <h2>Future applications</h2>
+                    <p>New projects and ecosystem improvements.</p>
+                </article>
+            </section>
+
+            <section class="page" id="support" hidden>
+                <div class="page-heading">
+                    <div>
+                        <h1>Support</h1>
+                        <p>Help and troubleshooting.</p>
+                    </div>
+                </div>
+
+                <article class="card content-card">
+                    <h2>Frequently asked questions</h2>
+
+                    <details>
+                        <summary>How can I download Taco Monitor?</summary>
+                        <p>Access is currently limited to authorized
+                           private testers.</p>
+                    </details>
+
+                    <details>
+                        <summary>Why is a hardware sensor unavailable?</summary>
+                        <p>Sensor availability depends on your hardware,
+                           drivers and operating system.</p>
+                    </details>
+
+                    <details>
+                        <summary>Does Taco Monitor require internet access?</summary>
+                        <p>Local hardware monitoring does not require
+                           an internet connection.</p>
+                    </details>
+                </article>
+            </section>
+
+            <section class="page" id="about" hidden>
+                <div class="page-heading">
+                    <div>
+                        <h1>About</h1>
+                        <p>Independent software development.</p>
+                    </div>
+                </div>
+
+                <article class="card content-card">
+                    <div class="product-heading">
+                        <img src="assets/icons/logo.svg" alt="">
+                        <div>
+                            <h2>TacoTechLab</h2>
+                            <p>Established 2026</p>
+                        </div>
+                    </div>
+                    <p>Building modern software focused on performance,
+                       simplicity, privacy and thoughtful design.</p>
+                </article>
+            </section>
+
+            <section class="page" id="privacy" hidden>
+    <div class="page-heading">
+        <div>
+            <h1>Privacy</h1>
+            <p>Your privacy matters.</p>
+        </div>
+        <span class="chip">Privacy Center</span>
+    </div>
+
+    <article class="card privacy-hero">
+        <div class="privacy-symbol">
+            <svg viewBox="0 0 24 24" fill="none"
+                 stroke="currentColor" stroke-width="1.6"
+                 aria-hidden="true">
+                <path d="M12 2 3 6v6c0 5 9 10 9 10s9-5 9-10V6z"/>
+                <path d="m8 12 3 3 5-6"/>
+            </svg>
+        </div>
+        <h2>Privacy by design</h2>
+        <p>
+            TacoTechLab Software Center is designed
+            to operate without tracking or analytics.
+        </p>
+    </article>
+
+    <div class="privacy-grid">
+
+        <article class="card privacy-item">
+            <small>01</small>
+            <h2>No tracking</h2>
+            <p>No advertising trackers are intentionally included.</p>
+        </article>
+
+        <article class="card privacy-item">
+            <small>02</small>
+            <h2>Local preferences</h2>
+            <p>Appearance and language preferences are stored locally in your browser.</p>
+        </article>
+
+        <article class="card privacy-item">
+            <small>03</small>
+            <h2>No account required</h2>
+            <p>You do not need an account to browse the software catalog.</p>
+        </article>
+
+        <article class="card privacy-item">
+            <small>04</small>
+            <h2>External communication</h2>
+            <p>Email communication is handled by your email provider.</p>
+        </article>
+
+        <article class="card privacy-item">
+            <small>05</small>
+            <h2>Hosting privacy</h2>
+            <p>A future hosting provider may process standard connection logs.</p>
+        </article>
+
+        <article class="card privacy-item">
+            <small>06</small>
+            <h2>Private software</h2>
+            <p>Private application installers are not publicly distributed through this website.</p>
+        </article>
+
+    </div>
+
+    <article class="card content-card">
+        <h2>Manage local data</h2>
+        <p>Remove your saved TacoTechLab website preferences.</p>
+
+        <button type="button" class="privacy-reset" id="privacy-reset">
+            Clear local preferences
+        </button>
+
+        <p id="privacy-feedback" role="status"></p>
+    </article>
+
+    <article class="card content-card">
+        <h2>Privacy contact</h2>
+        <p>Contact TacoTechLab with privacy-related questions.</p>
+        <a class="privacy-email" href="mailto:TacoTechLab@proton.me">
+            TacoTechLab@proton.me
+        </a>
+    </article>
+</section>
+<section class="page" id="appearance" hidden>
+                <div class="page-heading">
+                    <div>
+                        <h1>Appearance</h1>
+                        <p>Personalize your TacoTechLab experience.</p>
+                    </div>
+                </div>
+
+                <article class="card content-card">
+                    <h2>Theme</h2>
+                    <p>Choose your preferred interface style.</p>
+
+                    <div class="theme-options">
+                        <button data-theme-choice="dark">
+                            <span class="theme-preview dark-preview"></span>
+                            Dark
+                        </button>
+                        <button data-theme-choice="black">
+                            <span class="theme-preview black-preview"></span>
+                            Black
+                        </button>
+                        <button data-theme-choice="light">
+                            <span class="theme-preview light-preview"></span>
+                            Light
+                        </button>
+                    </div>
+                </article>
+
+                <article class="card content-card">
+                    <h2>Accent color</h2>
+                    <p>Customize the primary interface color.</p>
+                    <div id="accent-options"></div>
+                </article>
+
+                <article class="card content-card">
+                    <h2>Interface density</h2>
+                    <select id="density-select">
+                        <option value="compact">Compact</option>
+                        <option value="normal">Normal</option>
+                        <option value="comfort">Comfort</option>
+                    </select>
+
+                    <label class="setting-row">
+                        Interface animations
+                        <input type="checkbox" id="animations-toggle" checked>
+                    </label>
+
+                    <button class="secondary-button" id="reset-settings">
+                        Restore defaults
+                    </button>
+                </article>
+
+            </section>
+
+        </div>
+
+        <footer>
+            <span>2026 TacoTechLab</span>
+            <span>Software Center 1.0.0</span>
+        </footer>
+
+    </main>
+</div>
+
+<div id="mobile-overlay" hidden></div>
+
+</body>
+</html>
+
+
+
+
+
+
+
+

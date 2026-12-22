@@ -1,0 +1,159 @@
+﻿/* TacoTechLab Contact Center */
+
+.contact-card {
+    position: relative;
+    overflow: hidden;
+    margin-bottom: var(--gap);
+}
+
+.contact-card::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    height: 2px;
+    background: var(--accent);
+}
+
+.contact-header {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    margin-bottom: 20px;
+}
+
+.contact-icon {
+    width: 54px;
+    height: 54px;
+    flex-shrink: 0;
+    display: grid;
+    place-items: center;
+    color: var(--accent);
+    background: var(--control);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+}
+
+.contact-icon svg {
+    width: 27px;
+    height: 27px;
+}
+
+.contact-header h2 {
+    margin: 0;
+    font-size: 22px;
+}
+
+.contact-header p {
+    margin: 4px 0 0;
+    color: var(--muted);
+}
+
+.contact-email-box {
+    padding: 18px;
+    background: var(--graph);
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    margin: 20px 0;
+}
+
+.contact-email-box small {
+    display: block;
+    color: var(--muted);
+    margin-bottom: 6px;
+}
+
+.contact-email-address {
+    color: var(--text);
+    font-size: 20px;
+    font-weight: 600;
+    overflow-wrap: anywhere;
+    text-decoration: none;
+}
+
+.contact-email-address:hover {
+    color: var(--accent);
+}
+
+.contact-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.contact-copy {
+    background: var(--control);
+    color: var(--text);
+    border: 1px solid var(--border);
+    padding: 10px 18px;
+    border-radius: 7px;
+    font: inherit;
+    cursor: pointer;
+}
+
+.contact-copy:hover {
+    border-color: var(--accent);
+}
+
+.contact-topics {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 10px;
+    margin: 20px 0;
+}
+
+.contact-topic {
+    padding: 13px;
+    background: var(--graph);
+    border: 1px solid var(--border);
+    border-radius: 7px;
+    color: var(--muted);
+    text-align: center;
+}
+
+.contact-note {
+    font-size: 12px;
+    color: var(--muted);
+    border-top: 1px solid var(--border);
+    padding-top: 16px;
+}
+
+.contact-feedback {
+    min-height: 20px;
+    color: var(--muted);
+    font-size: 12px;
+    margin-top: 8px;
+}
+
+.footer-contact {
+    color: var(--muted);
+    text-decoration: none;
+    overflow-wrap: anywhere;
+}
+
+.footer-contact:hover {
+    color: var(--accent);
+}
+
+@media (max-width: 760px) {
+    .contact-topics {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    footer {
+        flex-wrap: wrap;
+        gap: 8px;
+    }
+}
+
+@media (max-width: 480px) {
+    .contact-email-address {
+        font-size: 16px;
+    }
+
+    .contact-actions > * {
+        width: 100%;
+        text-align: center;
+    }
+}

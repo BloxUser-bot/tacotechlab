@@ -1,0 +1,181 @@
+﻿/* Application Management Engine */
+
+.registry-toolbar {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-bottom: 20px;
+}
+
+.registry-toolbar input {
+    flex: 1;
+    min-width: 180px;
+}
+
+.registry-toolbar select {
+    min-width: 145px;
+}
+
+.registry-summary {
+    color: var(--muted);
+    font-size: 12px;
+    margin-bottom: 14px;
+}
+
+.registry-card {
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+    transition: border-color .2s;
+}
+
+.registry-card:hover {
+    border-color: var(--accent);
+}
+
+.registry-card-header {
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    gap: 12px;
+}
+
+.registry-card-header img {
+    width: 58px;
+    height: 58px;
+    object-fit: contain;
+}
+
+.registry-card h2 {
+    font-size: 21px;
+}
+
+.registry-card p {
+    flex: 1;
+}
+
+.registry-card .primary-button {
+    margin-top: 4px;
+    width: 100%;
+}
+
+.registry-meta {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 10px;
+    padding: 14px 0;
+    border-top: 1px solid var(--border);
+    border-bottom: 1px solid var(--border);
+}
+
+.registry-meta small {
+    display: block;
+    font-size: 10px;
+    text-transform: uppercase;
+    letter-spacing: .5px;
+}
+
+.registry-meta strong {
+    display: block;
+    font-weight: 500;
+    margin-top: 4px;
+}
+
+.registry-status {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    font-size: 11px;
+    padding: 5px 9px;
+    border-radius: 5px;
+    border: 1px solid var(--border);
+    background: var(--control);
+}
+
+.registry-status::before {
+    content: "";
+    width: 6px;
+    height: 6px;
+    border-radius: 50%;
+    background: var(--muted);
+}
+
+.registry-status[data-channel="Beta"]::before {
+    background: #ff8c42;
+}
+
+.registry-status[data-channel="Alpha"]::before {
+    background: #a78bfa;
+}
+
+.registry-status[data-channel="Stable"]::before {
+    background: #4ade80;
+}
+
+.registry-status[data-channel="Development"]::before {
+    background: #60a5fa;
+}
+
+.registry-status[data-channel="RC"]::before {
+    background: #facc15;
+}
+
+.registry-release {
+    margin-bottom: var(--gap);
+    border-left: 3px solid var(--accent);
+}
+
+.registry-release-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    margin-bottom: 12px;
+}
+
+.registry-release ul {
+    padding-left: 20px;
+    color: var(--muted);
+}
+
+.registry-release li {
+    padding: 3px 0;
+}
+
+.registry-empty {
+    text-align: center;
+    padding: 45px 20px;
+    color: var(--muted);
+}
+
+.registry-release-filters {
+    display: flex;
+    gap: 12px;
+    flex-wrap: wrap;
+    margin-bottom: 20px;
+}
+
+.registry-card button:disabled {
+    cursor: default;
+    opacity: .6;
+}
+
+html[data-animations="false"] .registry-card {
+    transition: none;
+}
+
+@media (max-width: 550px) {
+    .registry-toolbar {
+        flex-direction: column;
+    }
+
+    .registry-toolbar input,
+    .registry-toolbar select {
+        width: 100%;
+    }
+
+    .registry-release-header {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+}

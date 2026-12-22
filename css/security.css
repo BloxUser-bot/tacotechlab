@@ -1,0 +1,121 @@
+﻿/* Security and Optimization Update */
+
+.privacy-hero {
+    text-align: center;
+    padding: 38px 24px;
+    margin-bottom: var(--gap);
+}
+
+.privacy-symbol {
+    width: 76px;
+    height: 76px;
+    display: grid;
+    place-items: center;
+    color: var(--accent);
+    background: var(--control);
+    border: 1px solid var(--border);
+    border-radius: 18px;
+    margin: 0 auto 20px;
+}
+
+.privacy-symbol svg {
+    width: 40px;
+    height: 40px;
+}
+
+.privacy-hero h2 {
+    font-size: 26px;
+    margin-bottom: 10px;
+}
+
+.privacy-hero p {
+    color: var(--muted);
+}
+
+.privacy-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: var(--gap);
+    margin-bottom: var(--gap);
+}
+
+.privacy-item small {
+    color: var(--accent);
+    font-weight: 600;
+}
+
+.privacy-item h2 {
+    font-size: 17px;
+    margin: 12px 0 8px;
+}
+
+.privacy-item p {
+    color: var(--muted);
+}
+
+.privacy-reset {
+    color: var(--text);
+    background: var(--control);
+    border: 1px solid var(--border);
+    border-radius: 7px;
+    padding: 10px 18px;
+    font: inherit;
+    cursor: pointer;
+}
+
+.privacy-reset:hover {
+    border-color: var(--accent);
+}
+
+.privacy-email {
+    color: var(--accent);
+    overflow-wrap: anywhere;
+}
+
+#privacy-feedback {
+    color: var(--muted);
+    font-size: 12px;
+}
+
+img {
+    max-width: 100%;
+}
+
+button:focus-visible,
+a:focus-visible,
+input:focus-visible,
+select:focus-visible,
+summary:focus-visible {
+    outline: 2px solid var(--accent);
+    outline-offset: 3px;
+}
+
+html[data-animations="false"] *,
+html[data-animations="false"] *::before,
+html[data-animations="false"] *::after {
+    animation: none !important;
+    transition: none !important;
+    scroll-behavior: auto !important;
+}
+
+@media (max-width: 1000px) {
+    .privacy-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+@media (max-width: 550px) {
+    .privacy-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+        animation: none !important;
+        transition: none !important;
+        scroll-behavior: auto !important;
+    }
+}
