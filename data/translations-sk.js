@@ -165,3 +165,14 @@
         "Pink": "Ružová"
     });
 })();
+
+/* Private distribution translations v1.2.1 */
+Object.assign(window.TacoTranslations, {
+    "Download Taco Monitor": "Stiahnu\u0165 Taco Monitor",
+    "Private distribution": "S\u00fakromn\u00e1 distrib\u00facia",
+    "Restricted access": "Obmedzen\u00fd pr\u00edstup",
+    "Windows - Private Beta": "Windows - S\u00fakromn\u00e1 beta",
+    "Download - Coming soon": "Stiahnutie - u\u017e \u010doskoro",
+    "Request Access": "Po\u017eiada\u0165 o pr\u00edstup",
+    "Available only to approved users.": "Dostupn\u00e9 iba schv\u00e1len\u00fdm pou\u017e\u00edvate\u013eom."
+});
